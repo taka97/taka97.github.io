@@ -54,3 +54,21 @@ Chỉ dùng các vật phẩm sau:
 ### Lưu ý
 
 - Giữ lại Tăng tốc Huấn luyện quân và Tăng tốc Vạn năng.
+
+## Ngày 3: Thứ Tư
+
+### Vật phẩm ưu tiên
+
+Chỉ dùng các vật phẩm sau:
+
+- Prisoner Armour Power Data & All Module Chest (điểm tính khi mở hộp Chest trong túi đồ)
+- Blue Shards
+- Purple Shards
+- Yellow Shards
+- Tomes
+- Reins Spin cho Panda
+- Stamina (bật tự động truy đuổi và tự động tham gia; giữ tự động tham gia hoạt động suốt cả ngày)
+
+### Tỷ lệ Gorilla
+
+0 / 10 / 90

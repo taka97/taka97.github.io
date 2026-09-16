@@ -54,3 +54,21 @@ Use these items only:
 ### Notes
 
 - Save your Troop Training Speed Ups and Universal Speed Ups.
+
+## Day 3: Wednesday
+
+### Priority Items
+
+Use these items only:
+
+- Prisoner Armour Power Data & All Module Chest (points count when you open the Chest boxes in your bag)
+- Blue Shards
+- Purple Shards
+- Yellow Shards
+- Tomes
+- Reins Spin for Panda
+- Stamina (set auto pursuit and auto join; keep auto join active throughout the entire day)
+
+### Gorilla Ratio
+
+0 / 10 / 90
