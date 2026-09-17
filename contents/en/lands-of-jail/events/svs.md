@@ -72,3 +72,22 @@ Use these items only:
 ### Gorilla Ratio
 
 0 / 10 / 90
+
+## Day 4: Thursday
+
+### Priority Items
+
+Use these items only:
+
+- Magnets, Coils and Gears
+- Satellite Upgrades
+- Tomes
+- Troop Speed Ups
+
+### Notes
+
+- Conflict begins at reset.
+
+### Gorilla Ratio
+
+0 / 26 / 74

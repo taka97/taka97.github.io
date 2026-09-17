@@ -72,3 +72,22 @@ Chỉ dùng các vật phẩm sau:
 ### Tỷ lệ Gorilla
 
 0 / 10 / 90
+
+## Ngày 4: Thứ Năm
+
+### Vật phẩm ưu tiên
+
+Chỉ dùng các vật phẩm sau:
+
+- Magnets, Coils and Gears
+- Satellite Upgrades
+- Tomes
+- Tăng tốc Quân
+
+### Lưu ý
+
+- Xung đột bắt đầu ngay khi reset.
+
+### Tỷ lệ Gorilla
+
+0 / 26 / 74
