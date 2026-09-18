@@ -91,3 +91,24 @@ Use these items only:
 ### Gorilla Ratio
 
 0 / 26 / 74
+
+## Day 5: Friday
+
+### Priority Items
+
+Use these items only:
+
+- Hero Exclusives
+- Collection
+- Tomes
+- All Speed Ups
+
+### Notes
+
+- Last day — everything must go.
+- Conflict is live. Leave nothing for the enemy.
+- Official allies: U4A, GRD, CRS, RCS, AK1 & JOE. No attacks on these alliances.
+
+### Gorilla Ratio
+
+0 / 11 / 88

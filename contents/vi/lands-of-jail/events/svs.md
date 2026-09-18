@@ -91,3 +91,24 @@ Chỉ dùng các vật phẩm sau:
 ### Tỷ lệ Gorilla
 
 0 / 26 / 74
+
+## Ngày 5: Thứ Sáu
+
+### Vật phẩm ưu tiên
+
+Chỉ dùng các vật phẩm sau:
+
+- Hero Exclusives
+- Collection
+- Tomes
+- Tất cả loại Tăng tốc
+
+### Lưu ý
+
+- Ngày cuối — dùng hết mọi thứ.
+- Xung đột đang diễn ra. Không để lại gì cho kẻ địch.
+- Đồng minh chính thức: U4A, GRD, CRS, RCS, AK1 & JOE. Không tấn công các liên minh này.
+
+### Tỷ lệ Gorilla
+
+0 / 11 / 88
