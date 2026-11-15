@@ -11,18 +11,6 @@ aside:
 
 # {% include term.html key="lands_of_jail" %}
 
-## Tips & Tactics
-
-### Ratios for Gorilla
-
-- Space Gorilla — 0/10/90
-- Wise Gorilla — 0/15/85
-- Primal Gorilla — 0/26/74
-- Cyber Gorilla — 0/10/90
-- Armed Gorilla — 0/11/89
-- Treasure Gorilla — 0/30/70
-- Gorilla Warlord — 0/25/75
-
 ## Guides
 
 - [{% include term.html key="satellite" %}](/en/lands-of-jail/satellite/)
@@ -31,6 +19,7 @@ aside:
 ### Events
 
 - [Migration Operation](/en/lands-of-jail/events/migration-operation/)
+- [Gorilla Legion](/en/lands-of-jail/events/gorilla-legion/)
 
 ### Season 2
 

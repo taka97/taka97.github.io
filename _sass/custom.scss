@@ -88,6 +88,11 @@
     width: auto;
     margin-left: 1.5rem;
   }
+
+  /* Keeps the gorilla troop ratio (e.g. 0/10/90) on a single line. */
+  table.gorilla-table td:nth-child(3) {
+    white-space: nowrap;
+  }
 }
 
 /* Language switcher, injected into the header title bar by _includes/header.html. */
