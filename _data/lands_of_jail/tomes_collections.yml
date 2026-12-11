@@ -41,8 +41,7 @@ resources:
   - { key: CommonCoin, label: { en: "Common Trove Coin", vi: "Xu kỷ niệm Thường" }, icon: /assets/images/lands-of-jail/collections-tomes/common-trove-coin.png }
   - { key: RareCoin, label: { en: "Rare Trove Coin", vi: "Xu kỷ niệm Hiếm" }, icon: /assets/images/lands-of-jail/collections-tomes/rare-trove-coin.png }
   - { key: PreciousCoin, label: { en: "Precious Trove Coin", vi: "Xu kỷ niệm Quý" }, icon: /assets/images/lands-of-jail/collections-tomes/precious-trove-coin.png }
-  # No icon asset exists yet for Legendary Trove Coin (also icon-less in the Current Stock section).
-  - { key: LegendaryCoin, label: { en: "Legendary Trove Coin", vi: "Xu kỷ niệm Huyền thoại" } }
+  - { key: LegendaryCoin, label: { en: "Legendary Trove Coin", vi: "Xu kỷ niệm Huyền thoại" }, icon: /assets/images/lands-of-jail/collections-tomes/legendary-trove-coin.png }
 levelPostfixes:
   collection:
     star: { en: "star", vi: "sao" }
