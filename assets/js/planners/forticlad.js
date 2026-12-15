@@ -82,7 +82,7 @@ async function initializePlanner(container) {
   const stickyResources = [
     { key: 'fc', label: 'FC', icon: '/assets/images/lands-of-jail/forticlad/forticlad-core.png' },
     { key: 'afc', label: 'AFC' },
-    { key: 'hyperalloy', label: 'Hyperalloy' },
+    { key: 'hyperalloy', label: 'Hyperalloy', icon: '/assets/images/lands-of-jail/forticlad/hyperalloy.png' },
   ];
   let buildingSlice = { totals: null, stock: null };
   let researchSlice = { totals: null, stock: null };
