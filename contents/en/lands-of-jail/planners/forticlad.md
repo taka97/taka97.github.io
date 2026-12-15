@@ -31,7 +31,8 @@ Calculate Forticlad Core (FC), Advanced Forticlad Core (AFC), and Hyperalloy for
     <label for="forticlad-afc-on-hand">AFC current amount
       <input id="forticlad-afc-on-hand" data-role="afc-on-hand" data-resource-key="afc" type="text" pattern="[0-9,]*" inputmode="numeric" autocomplete="off">
     </label>
-    <label for="forticlad-hyperalloy-on-hand">Hyperalloy current amount
+    <label for="forticlad-hyperalloy-on-hand">
+      <span class="loj-planner__stock-label"><img class="loj-planner__stock-icon" src="/assets/images/lands-of-jail/forticlad/hyperalloy.png" alt="" width="24" height="24">Hyperalloy current amount</span>
       <input id="forticlad-hyperalloy-on-hand" data-role="hyperalloy-on-hand" data-resource-key="hyperalloy" type="text" pattern="[0-9,]*" inputmode="numeric" autocomplete="off">
     </label>
   </section>
@@ -57,7 +58,7 @@ Calculate Forticlad Core (FC), Advanced Forticlad Core (AFC), and Hyperalloy for
       </div>
       <div class="loj-planner__missing-card">
         <div class="loj-planner__missing-card-header">
-          <svg class="loj-planner__missing-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+          <img class="loj-planner__missing-card-icon" src="/assets/images/lands-of-jail/forticlad/hyperalloy.png" alt="">
           <span>Hyperalloy</span>
         </div>
         <output class="loj-planner__missing-card-value" data-role="summary-hyperalloy-needed">—</output>
